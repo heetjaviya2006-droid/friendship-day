@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Friendship Day! 🤝❤️</title>
+  <meta name="description" content="A beautiful and interactive Friendship Day greeting webpage with colorful gradients, background music, floating hearts, and surprises!" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet" />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Glowing Background Light Orbits -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Canvas for Confetti Fireworks -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Animated Floating Hearts Container -->
+  <div class="hearts-container" id="hearts-container"></div>
+
+  <!-- Music Audio Toggle Button -->
+  <button id="music-btn" class="music-toggle-btn" aria-label="Toggle Background Music">
+    <span class="music-icon">🎵</span>
+    <span class="music-label">Play Music</span>
+  </button>
+
+  <!-- Main Greeting Container -->
+  <main class="card-container" id="main-card">
+    <!-- Main Heading -->
+    <h1 class="main-title">
+      <span class="emoji-bounce">🤝</span> <span class="gradient-text">Happy Friendship Day!</span>
+    </h1>
+
+    <!-- Friendship Image with Glass Frame & Floating Badge -->
+    <div class="image-wrapper" id="image-frame">
+      <div class="photo-badge">Forever & Always 💖</div>
+      <img 
+        src="friendship.png" 
+        alt="Best Friends Celebrating Friendship Day" 
+        class="hero-img"
+        loading="eager"
+      />
+    </div>
+
+    <!-- Short Heartfelt Message -->
+    <div class="message-box">
+      <p class="message-text">
+        Thank you for always being there. Wishing you happiness, success, and endless memories. ❤️
+      </p>
+    </div>
+
+    <!-- Surprise Action Button -->
+    <div class="btn-glow-wrapper">
+      <button id="surprise-btn" class="btn-surprise">
+        <span class="btn-sparkle">✨</span>
+        <span>Click for a Surprise</span> 🎁
+      </button>
+    </div>
+
+    <!-- Single Friendship Quote -->
+    <div class="quote-container">
+      <p class="quote-text">"Good friends are like stars. You don't always see them, but you know they're always there."</p>
+      <span class="quote-author">✨ Happy Friendship Day ✨</span>
+    </div>
+
+    <!-- Footer Note -->
+    <footer class="footer-note">
+      <span>Crafted with love for an amazing friend 💖</span>
+      <div class="click-hint">Tip: Click anywhere to burst hearts! 💕</div>
+    </footer>
+  </main>
+
+  <!-- Modal Popup for Surprise Message -->
+  <div class="modal-overlay" id="modal-overlay" aria-hidden="true" role="dialog">
+    <div class="modal-card">
+      <div class="modal-sparkles">✨🌟✨</div>
+      <div class="modal-icon">🥳🎉</div>
+      <h2 class="modal-title">Special Message</h2>
+      <p class="modal-message">
+        You are an amazing friend! 💙 Happy Friendship Day!
+      </p>
+      <button id="close-modal-btn" class="modal-close-btn">
+        <span>Thank You!</span> ✨
+      </button>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
